@@ -26,6 +26,7 @@ export default function TillbaseProduct() {
               <a className="btn-g" target="_blank" rel="noreferrer"
                 href="https://wa.me/254707540010?text=I%27d%20like%20to%20try%20Tillbase">Ask about Tillbase</a>
               <a className="btn-o" href="/tillbase/privacy">Privacy policy</a>
+              <a className="btn-o" href="/tillbase/terms">Terms</a>
               <a className="btn-o" href="/tillbase/delete-account">Delete account</a>
             </div>
           </div>
