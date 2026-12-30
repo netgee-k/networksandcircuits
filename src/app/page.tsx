@@ -23,6 +23,7 @@ interface MediaItem {
 
 import { useEffect, useRef, useState, Suspense, lazy } from 'react';
 import Script from 'next/script';
+import TillbaseProduct from '@/components/TillbaseProduct';
 
 const ThreeBackground = lazy(() => import('@/components/ThreeBackground'));
 const AiBrain = lazy(() => import('@/components/AiBrain'));
@@ -113,7 +114,7 @@ P+J/hTNn
 =NJlL
 -----END PGP PUBLIC KEY BLOCK-----`;
 
-const NAV      = ['About','Services','AutoShift','Projects','Certifications','Coffee','Contact'];
+const NAV      = ['About','Services','AutoShift','Tillbase','Projects','Certifications','Coffee','Contact'];
 const ROLES    = ['Network Engineer','Cybersecurity Specialist','Penetration Tester','DevOps Engineer'];
 const SKILLS   = ['Penetration Testing','Network Security','Cisco / CCNA','AWS','Azure','Docker','Kubernetes','Python','JavaScript','TypeScript','Bash','Metasploit','Wireshark','Burp Suite','Nmap','SIEM','OSINT','PCI DSS','Digital Forensics'];
 const SERVICES = [
@@ -962,6 +963,8 @@ export default function Home() {
         </div>
       </section>
 
+      <TillbaseProduct />
+
       <section id="projects" className="section section-alt">
         <div className="s-inner">
           <div className="s-eyebrow reveal">MY Work</div>
@@ -1087,8 +1090,16 @@ export default function Home() {
                         {project.tags && project.tags.map(tag => <span key={tag} className="proj-tag">{tag}</span>)}
                       </div>
                       <div className="proj-links">
-                        <a href={project.github} target="_blank" rel="noreferrer" className="proj-link">⬡ GitHub</a>
-                        <a href={project.url} className="proj-link">↗ View</a>
+                        {project.github && (
+                          <a href={project.github} target="_blank" rel="noreferrer" className="proj-link">⬡ GitHub</a>
+                        )}
+                        {project.url && (
+                          project.url.toLowerCase().split('?')[0].endsWith('.apk') ? (
+                            <a href={project.url} download className="proj-link">↓ Download APK</a>
+                          ) : (
+                            <a href={project.url} target="_blank" rel="noreferrer" className="proj-link">↗ View</a>
+                          )
+                        )}
                       </div>
                     </div>
                   </div>
@@ -1245,6 +1256,7 @@ export default function Home() {
           <div className="footer-legal">
             <a href="/terms">Terms of Service</a>
             <a href="/privacy">Privacy Policy</a>
+            <a href="/tillbase/privacy">Tillbase Privacy</a>
             <a href="/refund">Refund Policy</a>
             <a href={`mailto:${CONTACT.email}`}>Support</a>
           </div>
