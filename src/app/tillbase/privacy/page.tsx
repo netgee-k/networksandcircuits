@@ -467,15 +467,23 @@ const BLOCKS: string[][] = [
   ],
   [
     "p",
-    "Information may be exchanged with payment providers, including Safaricom M-Pesa, when a user initiates or reconciles a supported payment transaction."
+    "Tillbase integrates with payment providers, including Safaricom M-Pesa, to support payment processing and transaction reconciliation."
   ],
   [
     "p",
-    "The information exchanged depends on the payment operation and may include transaction references, amounts, phone numbers and payment status."
+    "When a merchant or authorised cashier initiates an M-Pesa STK Push, Tillbase sends the customer's phone number, the requested amount and details needed to identify the request to Safaricom through its Daraja API."
   ],
   [
     "p",
-    "Payment providers independently process information according to their own terms and privacy policies."
+    "Safaricom processes the request and may return transaction information, including the transaction reference, receipt number, payment status, amount and timestamp."
+  ],
+  [
+    "p",
+    "The customer enters their M-Pesa PIN through Safaricom's own payment prompt. Tillbase does not collect, access or store it."
+  ],
+  [
+    "p",
+    "Information exchanged is limited to what is necessary for the payment operation. Payment providers process information under their own terms and privacy policies."
   ],
   [
     "h3",
