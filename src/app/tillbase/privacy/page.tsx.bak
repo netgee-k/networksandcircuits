@@ -250,6 +250,14 @@ const BLOCKS: string[][] = [
     "You can manage these permissions in your device settings. Some features may not work without them."
   ],
   [
+    "h3",
+    "2.7 Providing information"
+  ],
+  [
+    "p",
+    "Some information is necessary to create an account, sign in, process transactions and provide core Tillbase features. Without it, those features may not be available. Optional device permissions are only needed when you use the related feature."
+  ],
+  [
     "h2",
     "3. How We Use Personal Information"
   ],
@@ -550,6 +558,14 @@ const BLOCKS: string[][] = [
     "Closing an account does not necessarily result in the immediate deletion of every associated transaction, accounting or legally required record."
   ],
   [
+    "h3",
+    "7.1 Deleting your store and data"
+  ],
+  [
+    "p",
+    "A store owner can request deletion in the app, or through https://networksandcircuits.online/tillbase/delete-account. The store is closed when the request is made in the app, and its data is scheduled for permanent erasure after 30 days. This includes products, sales, customers, suppliers, expenses, devices and M-Pesa settings, and staff accounts stop working. Contact support within the 30 days if the request was a mistake. Records that must be kept by law are retained only as long as required."
+  ],
+  [
     "h2",
     "8. Data Security"
   ],
@@ -676,6 +692,10 @@ const BLOCKS: string[][] = [
   [
     "p",
     "These rights are subject to applicable legal conditions and limitations. Certain information may need to be retained to comply with legal obligations or to establish, exercise or defend legal claims."
+  ],
+  [
+    "p",
+    "Requests are handled in accordance with applicable data protection law. Some may be subject to legal limits, such as where information must be kept to meet a legal obligation."
   ],
   [
     "p",

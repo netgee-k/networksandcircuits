@@ -558,6 +558,14 @@ const BLOCKS: string[][] = [
     "Closing an account does not necessarily result in the immediate deletion of every associated transaction, accounting or legally required record."
   ],
   [
+    "h3",
+    "7.1 Deleting your store and data"
+  ],
+  [
+    "p",
+    "A store owner can request deletion in the app, or through https://networksandcircuits.online/tillbase/delete-account. The store is closed when the request is made in the app, and its data is scheduled for permanent erasure after 30 days. This includes products, sales, customers, suppliers, expenses, devices and M-Pesa settings, and staff accounts stop working. Contact support within the 30 days if the request was a mistake. Records that must be kept by law are retained only as long as required."
+  ],
+  [
     "h2",
     "8. Data Security"
   ],
